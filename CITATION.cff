@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Censoring-aware slowdown calibration (CASC) for delivery-date promising: code and reference results"
+type: software
+authors:
+  - family-names: Shuaib
+    given-names: Mohammed
+    email: shuaibjazu@gmail.com
+    affiliation: "Department of Computer Sciences, College of Engineering and Computer Sciences, Jazan University, Jazan, Saudi Arabia"
+date-released: 2026-12-11
